@@ -1,6 +1,4 @@
-const URL = "https://hqfdwwkeuonczvuhhkvo.supabase.co";
 
-const KEY = "sb_publishable_hEwugo323aYWsaI_kK29rQ_VVS-P-Jt";
 
 
 // SALVAR PRODUTO
